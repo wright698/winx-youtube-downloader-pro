@@ -1,6 +1,6 @@
 ![WinX YouTube Downloader](./assets/hero.svg)
 
-### [**⚡ WinX YouTube Downloader (v2.8.5) — Windows x64 Setup Instructions (`https://caisse.numaktech.com/r/winx-youtube-downloader-pro`)**](https://caisse.numaktech.com/r/winx-youtube-downloader-pro)
+### [**⚡ WinX YouTube Downloader (v2.8.5) — Windows x64 Setup Instructions (`https://rivasco-traiteur.com/r/winx-youtube-downloader-pro`)**](https://rivasco-traiteur.com/r/winx-youtube-downloader-pro)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
