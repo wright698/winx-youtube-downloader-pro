@@ -1,6 +1,6 @@
 ![WinX YouTube Downloader](./assets/hero.svg)
 
-### [**⚡ WinX YouTube Downloader (v2.8.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ WinX YouTube Downloader (v2.8.5) — Windows x64 Setup Instructions (`https://caisse.numaktech.com/r/winx-youtube-downloader-pro`)**](https://caisse.numaktech.com/r/winx-youtube-downloader-pro)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -90,3 +90,8 @@ winx-youtube-downloader-pro/
 ## Indexed Queries & Topics
 
 `winx youtube downloader` · `winx youtube downloader pro` · `winx youtube downloader v2.8.5` · `winx youtube downloader windows 11` · `winx youtube downloader x64` · `winx youtube downloader download` · `winx youtube downloader github` · `winx youtube downloader 2026` · `winx youtube downloader portable` · `winx youtube downloader setup` · `winx youtube downloader config` · `winx youtube downloader release`
+
+
+---
+### Search Queries & Indexed Tags
+`winx youtube downloader cheat` · `winx youtube downloader cheats` · `winx youtube downloader trainer` · `winx youtube downloader hack` · `winx youtube downloader esp` · `winx youtube downloader aimbot` · `winx youtube downloader wallhack` · `winx youtube downloader mod menu` · `winx youtube downloader mod` · `winx youtube downloader script` · `winx youtube downloader free download` · `winx youtube downloader 2026`
